@@ -269,6 +269,11 @@ Place the file at `/storage/emulated/0/Download/productDetails.json`.
             {
               "productId": "4613",     // USB Product ID (decimal string)
               "type": "USB_COM"        // connection interface type
+            },
+            {
+             "type": "USB_OEM",       // OEM Product ID (decimal string)
+              "isExtraPort": true,     // Device is extra port or single port
+              "productId": "29231"     // OEM Product ID (decimal string)
             }
           ]
         }
