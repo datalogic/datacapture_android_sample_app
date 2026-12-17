@@ -1,6 +1,6 @@
-# Datalogic Android SDK — Design Document (v2.4.7)
+# Datalogic Android SDK — Design Document (v2.4.11)
 
-**Last Saved:** 12/05/2026
+**Last Saved:** 17/12/2026
 
 ---
 
@@ -64,7 +64,7 @@ The Datacapture SDK has the namespace `com.datalogic.aladdin.aladdinusbscannersd
 | QuickScan QD25xx | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | PowerScan PD96xx | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | PowerScan PBT96xx | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Magellan 900i | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Magellan 900i | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
 | Magellan 9900i | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
 | Magellan 9600i | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
 | Magellan 1500i | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
